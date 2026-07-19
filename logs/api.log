@@ -1,0 +1,38 @@
+2026-07-19 10:36:44.140 | INFO | IP: 172.20.0.1 | ID: 9e213c2a-0ef3-464f-8517-8203db80da0f | "GET /" | Status: 200 | Latency: 0.1049s | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+2026-07-19 10:36:45.186 | INFO | IP: 172.20.0.1 | ID: a863a7f7-41ce-4622-9b49-28caa6977439 | "GET /favicon.ico" | Status: 404 | Latency: 0.0006s | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+2026-07-19 10:36:52.273 | INFO | IP: 172.20.0.1 | ID: 89c00e6d-2bd4-44d2-8b50-4f3df78ba395 | "GET /docs" | Status: 200 | Latency: 0.0003s | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+2026-07-19 10:36:53.132 | INFO | IP: 172.20.0.1 | ID: 00c6c569-fd1a-4d5f-acc1-095c3a6117d4 | "GET /openapi.json" | Status: 200 | Latency: 0.2839s | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+2026-07-19 10:37:48.114 | INFO | IP: 172.20.0.1 | ID: ac6ab6e6-120e-4f6c-8f50-09a4fa97755b | "GET /" | Status: 200 | Latency: 0.0018s | UA: curl/8.21.0
+2026-07-19 10:38:00.610 | INFO | IP: 172.20.0.1 | ID: e7464982-0aa1-4729-8cf1-eb73bc677f4c | "GET /api/v1/health" | Status: 200 | Latency: 0.1938s | UA: curl/8.21.0
+2026-07-19 10:38:54.456 | INFO | IP: 172.20.0.1 | ID: 15e8fd21-9933-4b89-b62c-cf39474ff23d | "GET /docs" | Status: 200 | Latency: 0.0006s | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+2026-07-19 10:38:55.018 | INFO | IP: 172.20.0.1 | ID: f1a2e92c-c341-49bf-bc21-e50951e76521 | "GET /openapi.json" | Status: 200 | Latency: 0.3471s | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+2026-07-19 10:39:22.007 | INFO | IP: 172.20.0.1 | ID: 2012bbcb-3f3c-452a-bb47-071351f37dae | "GET /api/v1/health" | Status: 200 | Latency: 0.0596s | UA: curl/8.21.0
+2026-07-19 10:41:53.562 | INFO | IP: 172.20.0.1 | ID: 92078ddc-9090-40a6-b808-cb542c4250dc | "GET /api/v1/health" | Status: 200 | Latency: 0.3872s | UA: curl/8.21.0
+2026-07-19 10:55:05.821 | INFO | IP: 172.20.0.1 | ID: 0ca05d47-8fff-4278-a4db-19ba97249434 | "GET /docs" | Status: 200 | Latency: 0.0005s | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+2026-07-19 10:55:06.582 | INFO | IP: 172.20.0.1 | ID: de64cda7-1c13-43e7-83f1-e627f61c765c | "GET /openapi.json" | Status: 200 | Latency: 0.3683s | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+2026-07-19 10:56:06.080 | INFO | IP: 172.20.0.1 | ID: 24d253ac-07e8-44d6-b11b-1822e47e60cb | "GET /api/v1/health" | Status: 200 | Latency: 3.3954s | UA: curl/8.21.0
+2026-07-19 11:13:50.997 | INFO | IP: testclient | ID: ad0ac502-431a-40bb-9c3e-3b30b3e1c571 | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0043s | UA: testclient
+2026-07-19 11:14:09.615 | INFO | IP: testclient | ID: 1fe2b07c-ef56-4394-a1ce-c99225b6ffb7 | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0055s | UA: testclient
+2026-07-19 11:15:12.787 | INFO | IP: testclient | ID: 14e8fa60-11c2-418f-8451-eb49dd2da68f | "POST /api/v1/bookmarks" | Status: 201 | Latency: 0.0266s | UA: testclient
+2026-07-19 11:15:13.629 | INFO | IP: testclient | ID: 636d16f7-ec90-4750-af63-88739942b102 | "POST /api/v1/history" | Status: 201 | Latency: 0.0210s | UA: testclient
+2026-07-19 11:15:13.693 | INFO | IP: testclient | ID: 1b4a9c56-c2e1-4b26-b06a-d661526fa3bc | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0037s | UA: testclient
+2026-07-19 11:15:47.724 | INFO | IP: testclient | ID: 4c70012f-98ca-46c0-aaae-1e8c61d76acd | "POST /api/v1/bookmarks" | Status: 201 | Latency: 0.0404s | UA: testclient
+2026-07-19 11:15:47.811 | INFO | IP: testclient | ID: c7d6e39e-9339-42df-8767-89bff5e08755 | "GET /api/v1/bookmarks" | Status: 200 | Latency: 0.0073s | UA: testclient
+2026-07-19 11:15:48.192 | INFO | IP: testclient | ID: 416c926b-edcb-4f12-8a5e-7ebbc3899d51 | "POST /api/v1/history" | Status: 201 | Latency: 0.0181s | UA: testclient
+2026-07-19 11:15:48.263 | INFO | IP: testclient | ID: 043271ef-0a19-420f-8bf6-bc4434df243f | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0044s | UA: testclient
+2026-07-19 11:16:12.467 | INFO | IP: testclient | ID: f47e3491-3431-4c47-9061-b16accc03e12 | "POST /api/v1/bookmarks" | Status: 201 | Latency: 0.0381s | UA: testclient
+2026-07-19 11:16:12.540 | INFO | IP: testclient | ID: 2d4a5bff-b648-4ced-b7a5-4d9f6a8e3bcc | "GET /api/v1/bookmarks" | Status: 200 | Latency: 0.0045s | UA: testclient
+2026-07-19 11:16:13.011 | INFO | IP: testclient | ID: ed6604a9-997d-4168-8899-ba64578e5423 | "POST /api/v1/history" | Status: 201 | Latency: 0.0374s | UA: testclient
+2026-07-19 11:16:13.082 | INFO | IP: testclient | ID: 646a1593-5d75-4da8-b7eb-d961a164566d | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0038s | UA: testclient
+2026-07-19 11:16:34.629 | INFO | IP: testclient | ID: aedf92fd-d9f7-4c27-b29a-dca06e384e74 | "POST /api/v1/bookmarks" | Status: 201 | Latency: 0.0256s | UA: testclient
+2026-07-19 11:16:34.700 | INFO | IP: testclient | ID: 0f2213a2-1d5c-460e-afdb-f26cd0a60a60 | "GET /api/v1/bookmarks" | Status: 200 | Latency: 0.0055s | UA: testclient
+2026-07-19 11:16:35.141 | INFO | IP: testclient | ID: 5be5cf60-1548-4bda-b851-ceace3502e6f | "POST /api/v1/history" | Status: 201 | Latency: 0.0157s | UA: testclient
+2026-07-19 11:16:35.209 | INFO | IP: testclient | ID: 1efdc428-e4c0-4d75-b30d-94f1411c7530 | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0047s | UA: testclient
+2026-07-19 11:16:35.585 | INFO | IP: testclient | ID: bbf1ac21-bb0e-49fa-a695-a96f107dacd8 | "GET /api/v1/settings" | Status: 200 | Latency: 0.0306s | UA: testclient
+2026-07-19 11:16:35.659 | INFO | IP: testclient | ID: cd629e34-5f14-4307-85f5-4a3f682462f9 | "PUT /api/v1/settings" | Status: 200 | Latency: 0.0031s | UA: testclient
+2026-07-19 11:16:50.777 | INFO | IP: testclient | ID: 99b270fa-fef4-4a80-984b-5fcd6a617f1b | "POST /api/v1/bookmarks" | Status: 201 | Latency: 0.0284s | UA: testclient
+2026-07-19 11:16:50.845 | INFO | IP: testclient | ID: 5b302334-23a2-4abc-b61f-51813ff1616a | "GET /api/v1/bookmarks" | Status: 200 | Latency: 0.0070s | UA: testclient
+2026-07-19 11:16:51.300 | INFO | IP: testclient | ID: cc56958d-0a50-43cf-b675-cdceee6de39f | "POST /api/v1/history" | Status: 201 | Latency: 0.0294s | UA: testclient
+2026-07-19 11:16:51.371 | INFO | IP: testclient | ID: 0217d9d8-b227-4e2a-b074-c50ed04a4cc7 | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0063s | UA: testclient
+2026-07-19 11:16:51.889 | INFO | IP: testclient | ID: f42a6f42-ca5b-4c05-b19f-b6c328064ec7 | "GET /api/v1/settings" | Status: 200 | Latency: 0.0194s | UA: testclient
+2026-07-19 11:16:51.965 | INFO | IP: testclient | ID: 5347e036-cda0-44dc-9897-73c85b21dfa8 | "PUT /api/v1/settings" | Status: 200 | Latency: 0.0054s | UA: testclient
