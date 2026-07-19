@@ -44,11 +44,11 @@ ENV=development
 DEBUG=true
 
 # Database (Supabase PostgreSQL)
-DATABASE_URL=postgresql+asyncpg://postgres:[YOUR-PASSWORD]@db.audplcczltbpjgrpjxwn.supabase.co:5432/postgres
+DATABASE_URL=postgresql+asyncpg://postgres:[YOUR-PASSWORD]@db.your-project.supabase.co:5432/postgres
 
 # Supabase Keys
 SUPABASE_URL=https://your-project.supabase.co
-SUPABASE_KEY=your-supabase-service-role-key
+SUPABASE_KEY=your-supabase-anon-key
 SUPABASE_JWT_SECRET=your-supabase-jwt-secret
 
 # Caching and Task Queue
