@@ -8,7 +8,6 @@ from app.core.config import settings
 from app.core.logger import setup_logging
 from app.middleware.error_handlers import register_error_handlers
 from app.middleware.logging import LoggingAndTrackingMiddleware
-from app.dependencies.rate_limiter import redis_client
 
 # 1. Routers
 from app.api.auth.router import router as auth_router
@@ -38,18 +37,10 @@ async def lifespan(app: FastAPI):
     setup_logging()
     logger.info("Initializing Krishna Browser Backend application service...")
     
-    # Verify Redis is reachable
-    try:
-        await redis_client.ping()
-        logger.info("Connection to Redis Cache Broker successful.")
-    except Exception as e:
-        logger.bind(category="errors").critical(f"Failed to ping Redis broker: {str(e)}")
-
     yield
 
     # Shutdown actions
-    logger.info("Shutting down backend pools and releasing channels...")
-    await redis_client.close()
+    logger.info("Shutting down backend pools...")
 
 
 # Initialize application instance

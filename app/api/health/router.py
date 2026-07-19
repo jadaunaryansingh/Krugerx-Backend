@@ -3,10 +3,8 @@ from fastapi import APIRouter, Depends, status
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text
 from loguru import logger
-import redis.asyncio as redis
 
 from app.database.session import get_db
-from app.dependencies.rate_limiter import redis_client
 from app.schemas.response import APIResponse
 
 router = APIRouter(
@@ -42,14 +40,8 @@ async def system_health_check(
         health_status["database"] = "offline"
         health_status["status"] = "unhealthy"
 
-    # 2. Redis Connection check
-    try:
-        await redis_client.ping()
-        health_status["cache"] = "online"
-    except Exception as e:
-        logger.bind(category="errors").error(f"Redis health check failed: {str(e)}")
-        health_status["cache"] = "offline"
-        health_status["status"] = "unhealthy"
+    # 2. Cache Connection check (in-memory, always online)
+    health_status["cache"] = "online"
 
     status_code = status.HTTP_200_OK if health_status["status"] == "healthy" else status.HTTP_503_SERVICE_UNAVAILABLE
 

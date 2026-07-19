@@ -36,3 +36,5 @@
 2026-07-19 11:16:34.119 | INFO | [SECURITY] IP: testclient | ID: 9b968b64-ddc1-4b1f-ac38-ec946a17621c | "POST /api/v1/auth/logout" | Status: 200 | Latency: 0.0060s | UA: testclient
 2026-07-19 11:16:50.215 | INFO | [SECURITY] IP: testclient | ID: 0db1a1d5-8535-4e29-9857-ecb188852710 | "GET /api/v1/auth/me" | Status: 200 | Latency: 0.0163s | UA: testclient
 2026-07-19 11:16:50.288 | INFO | [SECURITY] IP: testclient | ID: a0ed0140-2fa7-47b8-ac11-58527d37594d | "POST /api/v1/auth/logout" | Status: 200 | Latency: 0.0089s | UA: testclient
+2026-07-19 12:00:28.615 | INFO | [SECURITY] IP: testclient | ID: 26ba7592-b1c5-4b84-b8d5-4999bd4ae0ac | "GET /api/v1/auth/me" | Status: 200 | Latency: 0.0340s | UA: testclient
+2026-07-19 12:00:28.690 | INFO | [SECURITY] IP: testclient | ID: abf2ec3d-83c8-4521-afb6-b46d59c73e07 | "POST /api/v1/auth/logout" | Status: 200 | Latency: 0.0062s | UA: testclient

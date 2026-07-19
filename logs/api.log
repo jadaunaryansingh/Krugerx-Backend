@@ -36,3 +36,9 @@
 2026-07-19 11:16:51.371 | INFO | IP: testclient | ID: 0217d9d8-b227-4e2a-b074-c50ed04a4cc7 | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0063s | UA: testclient
 2026-07-19 11:16:51.889 | INFO | IP: testclient | ID: f42a6f42-ca5b-4c05-b19f-b6c328064ec7 | "GET /api/v1/settings" | Status: 200 | Latency: 0.0194s | UA: testclient
 2026-07-19 11:16:51.965 | INFO | IP: testclient | ID: 5347e036-cda0-44dc-9897-73c85b21dfa8 | "PUT /api/v1/settings" | Status: 200 | Latency: 0.0054s | UA: testclient
+2026-07-19 12:00:28.786 | INFO | IP: testclient | ID: fdc1f2cd-e25d-4573-a2a8-c299ecbf741b | "POST /api/v1/bookmarks" | Status: 201 | Latency: 0.0358s | UA: testclient
+2026-07-19 12:00:28.863 | INFO | IP: testclient | ID: c270d5e0-300f-4341-9370-2c18a49bb7ee | "GET /api/v1/bookmarks" | Status: 200 | Latency: 0.0069s | UA: testclient
+2026-07-19 12:00:28.962 | INFO | IP: testclient | ID: 07773b47-5be8-4dcc-8ec7-e22dff4b9314 | "POST /api/v1/history" | Status: 201 | Latency: 0.0300s | UA: testclient
+2026-07-19 12:00:29.032 | INFO | IP: testclient | ID: d82b1e1a-c57f-4083-9dc4-287a90b78413 | "DELETE /api/v1/history/bulk" | Status: 200 | Latency: 0.0053s | UA: testclient
+2026-07-19 12:00:29.125 | INFO | IP: testclient | ID: bc7f44e2-6f67-4602-9862-e42ab5692735 | "GET /api/v1/settings" | Status: 200 | Latency: 0.0312s | UA: testclient
+2026-07-19 12:00:29.200 | INFO | IP: testclient | ID: 808554e2-4d2e-4d1e-bc78-9788b33e5b81 | "PUT /api/v1/settings" | Status: 200 | Latency: 0.0059s | UA: testclient
