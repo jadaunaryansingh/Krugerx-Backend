@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     )
 
     # Project Configurations
-    PROJECT_NAME: str = "Krishna Browser Backend"
+    PROJECT_NAME: str = "Krugerx Browser Backend"
     ENV: str = "development"
     DEBUG: bool = True
     API_V1_STR: str = "/api/v1"
@@ -26,7 +26,7 @@ class Settings(BaseSettings):
     SUPABASE_KEY: str = "your-supabase-anon-key"          # publishable / anon key
     SUPABASE_SERVICE_KEY: str = "your-supabase-service-role-key"  # secret / service role key
     SUPABASE_JWT_SECRET: str = "your-supabase-jwt-secret-for-token-verification"
-    SUPABASE_STORAGE_BUCKET: str = "krishna-browser-storage"
+    SUPABASE_STORAGE_BUCKET: str = "krugerx-browser-storage"
 
     # Redis Configurations
     REDIS_URL: str = "redis://localhost:6379/0"

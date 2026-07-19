@@ -10,8 +10,8 @@ def test_create_bookmark(client: TestClient, mock_db_session: MagicMock) -> None
     Validate posting bookmark metadata.
     """
     payload = {
-        "title": "Krishna Home",
-        "url": "https://krishna.io",
+        "title": "Krugerx Home",
+        "url": "https://krugerx.io",
         "position": 1
     }
     
@@ -20,8 +20,8 @@ def test_create_bookmark(client: TestClient, mock_db_session: MagicMock) -> None
     
     data = response.json()
     assert data["success"] is True
-    assert data["data"]["title"] == "Krishna Home"
-    assert data["data"]["url"] == "https://krishna.io"
+    assert data["data"]["title"] == "Krugerx Home"
+    assert data["data"]["url"] == "https://krugerx.io"
 
 
 def test_get_bookmarks_list(client: TestClient, mock_db_session: MagicMock) -> None:

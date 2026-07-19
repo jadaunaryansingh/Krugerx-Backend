@@ -88,7 +88,7 @@ def mock_user() -> User:
     user_id = uuid.uuid4()
     user = User(
         id=user_id,
-        email="test_user@krishna-browser.local",
+        email="test_user@krugerx-browser.local",
         is_active=True
     )
     user.profile = Profile(

@@ -6,7 +6,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: krishna_api
+    container_name: krugerx_api
     command: uvicorn main:app --host 0.0.0.0 --port 8000 --reload
     volumes:
       - .:/workspace

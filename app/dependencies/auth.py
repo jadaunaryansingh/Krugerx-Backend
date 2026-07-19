@@ -49,7 +49,7 @@ async def get_current_user(
 
     if not user:
         # Synchronize user locally in a single transaction block
-        email = payload.get("email", f"{user_uuid.hex[:8]}@krishna-browser.local")
+        email = payload.get("email", f"{user_uuid.hex[:8]}@krugerx-browser.local")
         
         try:
             # Create user
@@ -60,7 +60,7 @@ async def get_current_user(
             # Create default Profile
             profile = Profile(
                 user_id=user_uuid, 
-                display_name=email.split("@")[0] if email else "Krishna User",
+                display_name=email.split("@")[0] if email else "Krugerx User",
                 avatar_url=None
             )
             db.add(profile)

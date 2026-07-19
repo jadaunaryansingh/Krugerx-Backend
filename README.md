@@ -1,6 +1,6 @@
 # Krugerx Browser Backend
 
-Production-ready backend for the AI-powered desktop **Krishna Browser**, built with FastAPI, Supabase, SQLAlchemy 2.0 Async, Celery, and Redis.
+Production-ready backend for the AI-powered desktop **Krugerx Browser**, built with FastAPI, Supabase, SQLAlchemy 2.0 Async, Celery, and Redis.
 
 ---
 
@@ -39,7 +39,7 @@ cp .env.example .env
 Ensure the database URL has the async prefix `postgresql+asyncpg://`:
 ```ini
 # Environment settings
-PROJECT_NAME="Krishna Browser Backend"
+PROJECT_NAME="Krugerx Browser Backend"
 ENV=development
 DEBUG=true
 

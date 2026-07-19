@@ -35,7 +35,7 @@ async def lifespan(app: FastAPI):
     """
     # Startup actions
     setup_logging()
-    logger.info("Initializing Krishna Browser Backend application service...")
+    logger.info("Initializing Krugerx Browser Backend application service...")
     
     yield
 
@@ -46,7 +46,7 @@ async def lifespan(app: FastAPI):
 # Initialize application instance
 app = FastAPI(
     title=settings.PROJECT_NAME,
-    description="Production-grade secure backend services for Krishna AI desktop browser.",
+    description="Production-grade secure backend services for Krugerx AI desktop browser.",
     version="1.0.0",
     docs_url="/docs",
     redoc_url="/redoc",
