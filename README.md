@@ -1,4 +1,4 @@
-# Krishna Browser Backend
+# Krugerx Browser Backend
 
 Production-ready backend for the AI-powered desktop **Krishna Browser**, built with FastAPI, Supabase, SQLAlchemy 2.0 Async, Celery, and Redis.
 
