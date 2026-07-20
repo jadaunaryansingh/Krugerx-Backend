@@ -294,7 +294,47 @@
 .dl-btn.ghost:hover {
     background: rgba(255, 255, 255, 0.08);
     border-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+.dl-btn.github {
+    background: rgba(255, 255, 255, 0.05);
+    color: #FFF;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+}
+
+.dl-btn.github:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--secondary, #ff9900);
+    color: var(--secondary, #ff9900);
     transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255, 153, 0, 0.25);
+}
+
+.nav-github {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    color: #FFF !important;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.nav-github:hover {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-color: #ff9900 !important;
+    color: #ff9900 !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(255, 153, 0, 0.2);
 }
 
 /* Sections */
