@@ -15,8 +15,9 @@ def download():
 
 @app.route('/download/exe', methods=['GET'])
 @app.route('/download/krugerx.exe', methods=['GET'])
+@app.route('/download/KrugerX-Setup-1.0.0-x64.exe', methods=['GET'])
 def download_exe():
-    return send_from_directory('static/downloads', 'krugerx.exe', as_attachment=True)
+    return send_from_directory('static/downloads', 'KrugerX-Setup-1.0.0-x64.exe', as_attachment=True, download_name='KrugerX-Setup-1.0.0-x64.exe')
 
 @app.route('/download/zip', methods=['GET'])
 @app.route('/download/krugerx-windows-x64.zip', methods=['GET'])
