@@ -24,6 +24,16 @@ def download_exe():
 def download_zip():
     return send_from_directory('static/downloads', 'krugerx-windows-x64.zip', as_attachment=True)
 
+@app.route('/download/apk', methods=['GET'])
+@app.route('/download/krugerx-android.apk', methods=['GET'])
+def download_apk():
+    return send_from_directory('static/downloads', 'krugerx-android.apk', as_attachment=True, download_name='KrugerX-1.0.0-Android.apk')
+
+@app.route('/download/ios', methods=['GET'])
+@app.route('/download/krugerx-ios.ipa', methods=['GET'])
+def download_ios():
+    return send_from_directory('static/downloads', 'krugerx-ios.ipa', as_attachment=True, download_name='KrugerX-1.0.0-iOS.ipa')
+
 @app.route('/status', methods=['GET'])
 async def backend_status():
     """Asynchronously ping the FastAPI backend health endpoint"""
