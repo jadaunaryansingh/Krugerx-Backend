@@ -696,50 +696,83 @@
 @media (max-width: 768px) {
     .dl-tabs-wrap {
         justify-content: flex-start;
-        padding-left: 20px;
-        padding-right: 20px;
+        padding-left: 12px;
+        padding-right: 12px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+    .dl-tabs-wrap::-webkit-scrollbar {
+        display: none;
     }
     .dl-tabs {
         justify-content: flex-start;
-        width: 100%;
+        width: max-content;
+        min-width: 100%;
+    }
+    .dl-tab {
+        padding: 10px 16px;
+        font-size: 0.85rem;
     }
     .dl-btn {
         width: 100%;
         justify-content: center;
+        text-align: center;
     }
 
-    .dl-hero { padding: 120px 5% 40px; }
-    .dl-title { font-size: 2.8rem; }
+    .dl-hero { padding: 90px 1rem 30px; }
+    .dl-title { 
+        font-size: clamp(2rem, 8vw, 3rem); 
+        word-break: break-word;
+    }
+    .dl-subtitle {
+        font-size: 0.95rem;
+    }
     
     .dl-panel-header {
         flex-direction: column;
         text-align: center;
-        padding: 40px 20px;
+        padding: 24px 16px;
+    }
+
+    .dl-platform-info h2 {
+        font-size: 1.6rem;
+        word-break: break-word;
     }
     
     .dl-buttons {
         justify-content: center;
+        flex-direction: column;
+        width: 100%;
     }
     
     .dl-steps::before {
-        left: 20px;
+        left: 18px;
     }
     
     .step-num {
-        width: 40px;
-        height: 40px;
-        font-size: 1.1rem;
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
     }
     
     .step-content {
-        padding: 20px;
+        padding: 16px 18px;
+        word-break: break-word;
+        overflow-wrap: anywhere;
     }
     
     .dl-step {
-        gap: 15px;
+        gap: 12px;
     }
     
     .req-grid {
         grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .req-item {
+        padding: 14px 18px;
     }
 }
